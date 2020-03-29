@@ -116,7 +116,7 @@ Generacion de Imagenes Locales:
 
     ![Texto enlace ](Enlace local "Texta que aparece cuando posiciono el cursor en el texto enlace")
 
-![Seguridad](seguridad.svg "CosasInWeb")
+![Seguridad](https://github.com/perez28/notas-markdown/blob/master/seguridad.svg "CosasInWeb")
 
 
 Reglas Github en Markdown
